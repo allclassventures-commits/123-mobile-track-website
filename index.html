@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>123 Mobile Track | GPS Trackers + Smart Vehicle Intelligence</title>
+    <meta
+      name="description"
+      content="123 Mobile Track connects rugged GPS trackers with onboard smart units for live location, vehicle readings, dash cameras, weight tracking, and fleet alerts."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="123 Mobile Track home">
+        <img
+          class="brand-logo"
+          src="assets/123-mobile-track-logo.png"
+          alt=""
+          aria-hidden="true"
+        />
+        <span>Mobile Track</span>
+      </a>
+      <nav class="nav-links" aria-label="Site sections">
+        <a href="#platform">Platform</a>
+        <a href="#live-tracking">Live tracking</a>
+        <a href="#live-tracking">ETA sharing</a>
+        <a href="#hardware">Hardware</a>
+        <a href="#use-cases">Use cases</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="#contact">Book demo</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="123 Mobile Track overview">
+        <img
+          class="hero-image"
+          src="assets/hero-smart-fleet.png"
+          alt="Vehicle interior with GPS tracking, diagnostics, dash camera, weight tracking, and alert dashboard overlays"
+        />
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">GPS tracking meets onboard vehicle intelligence</p>
+          <h1>123 Mobile Track</h1>
+          <p class="hero-copy">
+            Our GPS trackers connect with smart onboard units to monitor live
+            location, vehicle readings, dash cameras, weight tracking, and the
+            alerts your fleet needs before small problems become expensive ones.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#contact">Request a demo</a>
+            <a class="button secondary" href="#platform">Explore the system</a>
+          </div>
+          <div class="hero-stats" aria-label="Platform highlights">
+            <span><strong>Live</strong> GPS routes</span>
+            <span><strong>Customer</strong> ETA links</span>
+            <span><strong>OBD</strong> smart unit data</span>
+            <span><strong>Camera</strong> and weight alerts</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="signal-band" aria-label="Core product modules">
+        <div class="signal-item">
+          <span class="signal-icon">⌖</span>
+          <div>
+            <h2>Track every vehicle</h2>
+            <p>View routes, geofences, stops, and speed events in real time.</p>
+          </div>
+        </div>
+        <div class="signal-item">
+          <span class="signal-icon">⚙</span>
+          <div>
+            <h2>Read vehicle health</h2>
+            <p>Connect to smart units for battery, engine, fuel, and fault data.</p>
+          </div>
+        </div>
+        <div class="signal-item">
+          <span class="signal-icon">▣</span>
+          <div>
+            <h2>Watch the full load</h2>
+            <p>Bring cameras, weight tracking, and driver alerts into one view.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section split" id="platform">
+        <div class="section-copy">
+          <p class="eyebrow">One tracker. More than location.</p>
+          <h2>The feature fleets have been waiting for</h2>
+          <p>
+            123 Mobile Track is built around a new connected architecture:
+            rugged GPS trackers can link to onboard smart units, giving fleet
+            owners location data and live vehicle intelligence from the same
+            platform.
+          </p>
+          <a class="text-link" href="#contact">Talk to us about your vehicles</a>
+        </div>
+        <div class="feature-panel" aria-label="Interactive platform features">
+          <div class="tab-row" role="tablist" aria-label="Feature categories">
+            <button class="tab active" type="button" data-feature="gps">GPS</button>
+            <button class="tab" type="button" data-feature="eta">ETA links</button>
+            <button class="tab" type="button" data-feature="diagnostics">Readings</button>
+            <button class="tab" type="button" data-feature="camera">Cameras</button>
+            <button class="tab" type="button" data-feature="weight">Weight</button>
+          </div>
+          <div class="feature-output" aria-live="polite">
+            <span class="feature-kicker" id="feature-kicker">Live location</span>
+            <h3 id="feature-title">Know where every vehicle is, right now.</h3>
+            <p id="feature-description">
+              See route history, geofence movement, idle time, trip playback,
+              speed events, and arrival alerts from one clean dashboard.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section tracking-section" id="live-tracking">
+        <div class="section-copy">
+          <p class="eyebrow">Real-time tracking example</p>
+          <h2>Watch a vehicle move, report, and alert live.</h2>
+          <p>
+            This sample view shows how dispatch can follow one truck while the
+            GPS tracker and onboard smart unit send location, route progress,
+            speed, signal strength, engine status, and customer ETA details.
+          </p>
+        </div>
+        <div class="tracking-demo" aria-label="Real-time GPS tracking example">
+          <div class="demo-topbar">
+            <div>
+              <span class="live-dot" aria-hidden="true"></span>
+              <span class="demo-label">Live unit TRK-123</span>
+            </div>
+            <strong id="demo-clock">10:42:18 AM</strong>
+          </div>
+          <div class="map-stage">
+            <div class="map-base" aria-hidden="true"></div>
+            <svg class="street-map" viewBox="0 0 520 320" aria-hidden="true">
+              <path class="street major" d="M-20 258 C88 236 126 196 172 160 S278 126 340 84 S442 48 540 72" />
+              <path class="street major" d="M36 12 C64 88 96 138 146 178 S220 232 266 340" />
+              <path class="street major" d="M358 -18 C334 72 326 124 338 184 S382 262 402 340" />
+              <path class="street minor" d="M-16 92 C90 86 166 98 236 122 S366 146 532 124" />
+              <path class="street minor" d="M-10 188 C80 174 146 182 226 210 S354 246 532 222" />
+              <path class="street minor" d="M112 -12 C128 56 152 94 196 130 S252 196 274 326" />
+              <path class="street minor" d="M438 0 C414 72 404 128 416 184 S452 268 470 330" />
+              <path class="street small" d="M22 302 C110 278 188 268 274 282 S398 302 516 286" />
+              <path class="street small" d="M-8 34 C98 54 192 56 284 42 S412 22 528 38" />
+            </svg>
+            <svg class="route-svg" viewBox="0 0 520 320" aria-hidden="true">
+              <path
+                class="route-shadow"
+                d="M64 260 C122 230 142 190 190 162 S280 140 318 112 S404 70 458 82"
+              />
+              <path
+                class="route-line"
+                d="M64 260 C122 230 142 190 190 162 S280 140 318 112 S404 70 458 82"
+              />
+            </svg>
+            <span class="street-label label-one">North Industrial Pkwy</span>
+            <span class="street-label label-two">Market Street</span>
+            <span class="street-label label-three">Fleet Service Road</span>
+            <span class="map-area area-one">Warehouse</span>
+            <span class="map-area area-two">Service zone</span>
+            <span class="map-pin start">Depot</span>
+            <span class="map-pin finish">Job site</span>
+            <div class="vehicle-marker" id="vehicle-marker" aria-hidden="true">
+              <span></span>
+            </div>
+            <div class="customer-eta-card">
+              <span>Customer ETA link</span>
+              <strong id="customer-eta">Arriving in 14 min</strong>
+              <p id="customer-message">Text sent: Track your technician live.</p>
+              <button type="button" id="send-eta-button">Send ETA</button>
+            </div>
+          </div>
+          <div class="tracking-metrics">
+            <div>
+              <span>Speed</span>
+              <strong id="demo-speed">42 mph</strong>
+            </div>
+            <div>
+              <span>ETA</span>
+              <strong id="demo-eta">14 min</strong>
+            </div>
+            <div>
+              <span>Signal</span>
+              <strong id="demo-signal">98%</strong>
+            </div>
+            <div>
+              <span>Engine</span>
+              <strong id="demo-engine">Normal</strong>
+            </div>
+          </div>
+          <div class="route-progress" aria-label="Route progress">
+            <span id="demo-progress-bar"></span>
+          </div>
+          <p class="demo-status" id="demo-status">
+            Vehicle left depot and is moving inside the assigned route.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="hardware">
+        <div class="section-heading">
+          <p class="eyebrow">Built for real vehicles</p>
+          <h2>Hardware that grows with the fleet</h2>
+        </div>
+        <div class="hardware-grid">
+          <article>
+            <span class="card-icon">01</span>
+            <h3>GPS tracker</h3>
+            <p>
+              Rugged tracking hardware for live location, movement history,
+              theft recovery, driver events, and geofence notifications.
+            </p>
+          </article>
+          <article>
+            <span class="card-icon">02</span>
+            <h3>Onboard smart unit</h3>
+            <p>
+              Vehicle-connected module for engine readings, battery voltage,
+              trouble codes, fuel data, and equipment status.
+            </p>
+          </article>
+          <article>
+            <span class="card-icon">03</span>
+            <h3>Connected accessories</h3>
+            <p>
+              Add dash cameras, weight tracking sensors, and equipment monitors
+              so every vehicle can report what matters most.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section use-cases" id="use-cases">
+        <div class="section-copy">
+          <p class="eyebrow">Made for operators</p>
+          <h2>From mobile service to heavy equipment</h2>
+          <p>
+            Use 123 Mobile Track to protect vehicles, reduce downtime, verify
+            trips, understand load status, and give dispatchers sharper data
+            when crews are on the move.
+          </p>
+        </div>
+        <div class="case-list" aria-label="Use cases">
+          <span>Delivery fleets</span>
+          <span>Contractor trucks</span>
+          <span>Towing and recovery</span>
+          <span>Equipment trailers</span>
+          <span>Field service vans</span>
+          <span>Rental vehicles</span>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="section-copy">
+          <p class="eyebrow">Launch with us</p>
+          <h2>Tell us what your fleet needs to track.</h2>
+          <p>
+            Share a few details and we will help map the right tracker, smart
+            unit, camera, and sensor setup for your vehicles.
+          </p>
+        </div>
+        <form class="contact-form" aria-label="Demo request form">
+          <label>
+            Name
+            <input type="text" name="name" autocomplete="name" placeholder="Your name" />
+          </label>
+          <label>
+            Company
+            <input type="text" name="company" autocomplete="organization" placeholder="Company name" />
+          </label>
+          <label>
+            Fleet size
+            <select name="fleet-size">
+              <option>1-5 vehicles</option>
+              <option>6-25 vehicles</option>
+              <option>26-100 vehicles</option>
+              <option>100+ vehicles</option>
+            </select>
+          </label>
+          <label>
+            What do you want to monitor?
+            <textarea name="message" rows="4" placeholder="GPS, cameras, engine readings, weight tracking, alerts..."></textarea>
+          </label>
+          <button class="button primary" type="submit">Send request</button>
+          <p class="form-note" id="form-note">This demo form is ready for connection to your email or CRM.</p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>123 Mobile Track</span>
+      <span>GPS trackers, smart onboard units, cameras, and fleet intelligence.</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
